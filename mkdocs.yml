@@ -1,0 +1,64 @@
+site_name: TypeScript for Python Developers
+site_description: A production-focused 30-day guide to TypeScript and modern web development for experienced Python developers.
+site_url: https://lokeshnanda.github.io/ts-learning-for-py-devs/
+repo_url: https://github.com/lokeshnanda/ts-learning-for-py-devs
+theme:
+  name: material
+  language: en
+  palette:
+  - scheme: default
+    primary: indigo
+    accent: indigo
+    toggle:
+      icon: material/brightness-7
+      name: Switch to dark mode
+  - scheme: slate
+    primary: indigo
+    accent: indigo
+    toggle:
+      icon: material/brightness-4
+      name: Switch to light mode
+plugins:
+- search
+markdown_extensions:
+- pymdownx.superfences
+- pymdownx.highlight:
+    anchor_linenums: true
+- toc:
+    toc_depth: 3
+docs_dir: docs
+nav:
+- Home: index.md
+- Curriculum:
+  - Overview: curriculum/overview.md
+  - Plan: curriculum/plan_30_days.md
+  - Day 1 – Web Basics: curriculum/day_01_web_basics.md
+  - Day 2 – TypeScript Setup and Toolchain: curriculum/day_02_typescript_setup.md
+  - Day 3 – Types and Type Annotations: curriculum/day_03_types_annotations.md
+  - Day 4 – Functions and Execution Context: curriculum/day_04_functions_execution_context.md
+  - Day 5 – DOM APIs and Events: curriculum/day_05_dom_apis_events.md
+  - Day 6 – Async and Promises: curriculum/day_06_async_promises.md
+  - Day 7 – Interfaces and Type Shapes: curriculum/day_07_interfaces_type_shapes.md
+  - Day 8 – Unions, Literals, and Narrowing: curriculum/day_08_unions_literals_narrowing.md
+  - Day 9 – Generics: curriculum/day_09_generics.md
+  - Day 10 – Modules and Imports: curriculum/day_10_modules_imports.md
+  - Day 11 – Classes and Prototypes: curriculum/day_11_classes_prototypes.md
+  - Day 12 – Error Handling and Custom Types: curriculum/day_12_error_handling.md
+  - Day 13 – HTML Semantics and Accessibility: curriculum/day_13_html_semantics_accessibility.md
+  - Day 14 – CSS Fundamentals for Component UIs: curriculum/day_14_css_fundamentals.md
+  - Day 15 – Layout (Flexbox and Grid): curriculum/day_15_layout_flexbox_grid.md
+  - Day 16 – Responsive Design and Media Queries: curriculum/day_16_responsive_design.md
+  - Day 17 – Component Thinking (without a framework): curriculum/day_17_component_thinking.md
+  - Day 18 – State and the DOM: curriculum/day_18_state_and_dom.md
+  - Day 19 – Forms and Validation: curriculum/day_19_forms_validation.md
+  - Day 20 – Fetch and API Integration: curriculum/day_20_fetch_api_integration.md
+  - Day 21 – Client-Side Routing Concepts: curriculum/day_21_client_side_routing.md
+  - Day 22 – Build Tools (Vite) and Project Structure: curriculum/day_22_build_tools_vite.md
+  - Day 23 – React and TypeScript Introduction: curriculum/day_23_react_typescript_intro.md
+  - Day 24 – Components and Props: curriculum/day_24_components_props.md
+  - Day 25 – Hooks and State: curriculum/day_25_hooks_state.md
+  - Day 26 – Data Fetching and Effects: curriculum/day_26_data_fetching_effects.md
+  - Day 27 – Testing TypeScript: curriculum/day_27_testing_typescript.md
+  - Day 28 – Chrome Extension Basics: curriculum/day_28_chrome_extension_basics.md
+  - Day 29 – Debugging and DevTools: curriculum/day_29_debugging_devtools.md
+  - Day 30 – Production Patterns and Deployment: curriculum/day_30_production_deployment.md

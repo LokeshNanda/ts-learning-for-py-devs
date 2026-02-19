@@ -1,0 +1,23 @@
+# MkDocs build output
+site/
+
+# Cursor / IDE – not pushed, not in docs
+.cursor/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+rules/
+comparisons/
+templates/
+/docs/comparisons/
+/docs/rules/
+/docs/templates/
+/prompts/
